@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # astro-portfolio-theme
 
 Portfolio template built with Astro. All your content lives in simple JSON files. Edit them, run a build command, and your finished static site lands in `./output/` ready on github pages, gitlab pages, upload anywhere.
@@ -1060,3 +1061,6 @@ Controls that require a backend, authentication system, or session management ar
 
 ![Astro Portfolio Theme Official Footer Section](https://raw.githubusercontent.com/MarcusHoltz/marcusholtz.github.io/refs/heads/main/assets/img/posts/astro-portfolio-theme-9-footer.png "Footer, incase you forgot this wasnt instagram")
 
+=======
+# Personal-Website
+>>>>>>> 1f0c5b76df0ffcdeb8602f4d06b19503c63170f4
